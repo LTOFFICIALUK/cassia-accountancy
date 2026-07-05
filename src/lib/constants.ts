@@ -1,11 +1,16 @@
 export const SITE_NAME = "Cassia Accountancy";
 export const SITE_URL = "https://www.cassiaaccountancy.co.uk";
 export const SITE_DESCRIPTION =
-  "Cassia Accountancy helps small business owners with bookkeeping, tax returns, cloud accounting and Making Tax Digital support. Friendly, straightforward accountancy services across the UK.";
+  "Cassia Accountancy helps small business owners in Wirral, Merseyside and across the UK with bookkeeping, tax returns, cloud accounting and Making Tax Digital support.";
+export const BUSINESS_LOCATION = "Wirral, Merseyside";
 export const FOUNDER_NAME = "Sarah Cassia Davies MAAT";
+export const FOUNDER_EMAIL = "sarah@cassiaaccountancy.co.uk";
+export const FOUNDER_LINKEDIN =
+  "https://www.linkedin.com/in/sarah-cassia-davies-973172418/";
 export const CONTACT_EMAIL = "hello@cassiaaccountancy.co.uk";
 export const CONTACT_PHONE = "0151 314 4530";
-export const CONTACT_MOBILE = "+44 7506 428805";
+export const CONTACT_MOBILE = "+447506428805";
+export const CONTACT_MOBILE_DISPLAY = "07506 428805";
 
 export const NAV_LINKS = [
   { href: "/", label: "Home" },

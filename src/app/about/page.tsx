@@ -5,14 +5,22 @@ import { CTASection } from "@/components/CTASection";
 import { Hero } from "@/components/Hero";
 import { JsonLd } from "@/components/JsonLd";
 import { SectionHeading } from "@/components/SectionHeading";
-import { FOUNDER_NAME, QUALIFICATIONS } from "@/lib/constants";
+import {
+  BUSINESS_LOCATION,
+  CONTACT_MOBILE,
+  CONTACT_MOBILE_DISPLAY,
+  FOUNDER_EMAIL,
+  FOUNDER_LINKEDIN,
+  FOUNDER_NAME,
+  QUALIFICATIONS,
+} from "@/lib/constants";
 import { IMAGES } from "@/lib/images";
 import { buildAboutStructuredData, createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
   title: "About",
   description:
-    "Meet Sarah Cassia Davies MAAT — an AAT-qualified accountant passionate about helping small business owners feel confident about their finances.",
+    "Meet Sarah Cassia Davies MAAT — an AAT-qualified accountant based in Wirral, Merseyside, helping small business owners feel confident about their finances.",
   path: "/about",
   ogImage: IMAGES.og.about,
 });
@@ -59,6 +67,10 @@ const AboutPage = () => {
                   My goal is to simplify the numbers, remove unnecessary stress and
                   help you build a stronger, more profitable business.
                 </p>
+                <p>
+                  I&apos;m based in {BUSINESS_LOCATION} and work with clients
+                  locally and across the UK — in person, by phone or online.
+                </p>
               </div>
 
               <div className="mt-10 rounded-xl border border-sage/10 bg-white p-6 shadow-sm sm:p-8">
@@ -69,6 +81,40 @@ const AboutPage = () => {
                   <CheckList items={QUALIFICATIONS} />
                 </div>
               </div>
+
+              <div className="mt-6 rounded-xl border border-sage/10 bg-white p-6 shadow-sm sm:p-8">
+                <h3 className="font-heading text-xl font-semibold text-sage">
+                  Get in Touch
+                </h3>
+                <ul className="mt-4 space-y-3 text-base text-charcoal-light">
+                  <li>
+                    <a
+                      href={`mailto:${FOUNDER_EMAIL}`}
+                      className="text-charcoal transition-colors hover:text-gold"
+                    >
+                      {FOUNDER_EMAIL}
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={`tel:${CONTACT_MOBILE}`}
+                      className="text-charcoal transition-colors hover:text-gold"
+                    >
+                      {CONTACT_MOBILE_DISPLAY}
+                    </a>
+                  </li>
+                  <li>
+                    <a
+                      href={FOUNDER_LINKEDIN}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-charcoal transition-colors hover:text-gold"
+                    >
+                      LinkedIn
+                    </a>
+                  </li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
@@ -78,7 +124,7 @@ const AboutPage = () => {
         <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
           <SectionHeading
             title="Who We Help"
-            subtitle="We work with small business owners across the UK who want clear, practical accountancy support."
+            subtitle="We work with small business owners in Wirral, Merseyside and across the UK who want clear, practical accountancy support."
           />
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {[

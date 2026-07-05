@@ -12,7 +12,7 @@ import { IMAGES } from "@/lib/images";
 import { buildPageStructuredData, createPageMetadata } from "@/lib/seo";
 
 const homeDescription =
-  "Cassia Accountancy helps small business owners with bookkeeping, tax returns, cloud accounting and Making Tax Digital support. Friendly, straightforward accountancy services across the UK.";
+  "Cassia Accountancy helps small business owners in Wirral, Merseyside and across the UK with bookkeeping, tax returns, cloud accounting and Making Tax Digital support.";
 
 export const metadata: Metadata = {
   ...createPageMetadata({
@@ -57,9 +57,9 @@ const HomePage = () => {
                 deadlines, bookkeeping and changing regulations.
               </p>
               <p className="mt-4 text-base leading-relaxed text-charcoal-light">
-                At Cassia Accountancy, we provide practical support and
-                straightforward advice so you can focus on growing your business
-                with confidence.
+                Based in Wirral, Merseyside, we support local business owners
+                and clients across the UK with practical advice so you can focus
+                on growing your business with confidence.
               </p>
             </div>
             <ContentImage image={IMAGES.content.homeIntro} />

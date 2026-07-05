@@ -3,14 +3,20 @@ import { ContactForm } from "@/components/ContactForm";
 import { Hero } from "@/components/Hero";
 import { JsonLd } from "@/components/JsonLd";
 import { SectionHeading } from "@/components/SectionHeading";
-import { CONTACT_EMAIL, CONTACT_PHONE } from "@/lib/constants";
+import {
+  BUSINESS_LOCATION,
+  CONTACT_MOBILE,
+  CONTACT_MOBILE_DISPLAY,
+  FOUNDER_EMAIL,
+  FOUNDER_LINKEDIN,
+} from "@/lib/constants";
 import { IMAGES } from "@/lib/images";
 import { buildPageStructuredData, createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
   title: "Contact",
   description:
-    "Get in touch with Cassia Accountancy. Book your free discovery call for bookkeeping, tax and Making Tax Digital support.",
+    "Get in touch with Cassia Accountancy in Wirral, Merseyside. Book your free discovery call for bookkeeping, tax and Making Tax Digital support.",
   path: "/contact",
   ogImage: IMAGES.og.contact,
 });
@@ -45,24 +51,46 @@ const ContactPage = () => {
               <div className="mt-8 space-y-6">
                 <div>
                   <p className="text-sm font-semibold uppercase tracking-wider text-gold">
+                    Location
+                  </p>
+                  <p className="mt-1 text-base text-charcoal-light">
+                    {BUSINESS_LOCATION} — serving local clients and businesses
+                    across the UK.
+                  </p>
+                </div>
+                <div>
+                  <p className="text-sm font-semibold uppercase tracking-wider text-gold">
                     Email
                   </p>
                   <a
-                    href={`mailto:${CONTACT_EMAIL}`}
+                    href={`mailto:${FOUNDER_EMAIL}`}
                     className="mt-1 block text-base text-charcoal transition-colors hover:text-gold"
                   >
-                    {CONTACT_EMAIL}
+                    {FOUNDER_EMAIL}
                   </a>
                 </div>
                 <div>
                   <p className="text-sm font-semibold uppercase tracking-wider text-gold">
-                    Phone
+                    Mobile
                   </p>
                   <a
-                    href={`tel:${CONTACT_PHONE.replace(/\s/g, "")}`}
+                    href={`tel:${CONTACT_MOBILE}`}
                     className="mt-1 block text-base text-charcoal transition-colors hover:text-gold"
                   >
-                    {CONTACT_PHONE}
+                    {CONTACT_MOBILE_DISPLAY}
+                  </a>
+                </div>
+                <div>
+                  <p className="text-sm font-semibold uppercase tracking-wider text-gold">
+                    LinkedIn
+                  </p>
+                  <a
+                    href={FOUNDER_LINKEDIN}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-1 block text-base text-charcoal transition-colors hover:text-gold"
+                  >
+                    Sarah Cassia Davies
                   </a>
                 </div>
                 <div>

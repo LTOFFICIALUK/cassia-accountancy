@@ -3,10 +3,12 @@ import { Button } from "@/components/Button";
 import { ContentImage } from "@/components/ContentImage";
 import { CheckList } from "@/components/CheckList";
 import { CTASection } from "@/components/CTASection";
+import { FurtherReading } from "@/components/FurtherReading";
 import { Hero } from "@/components/Hero";
 import { JsonLd } from "@/components/JsonLd";
 import { SectionHeading } from "@/components/SectionHeading";
 import { IMAGES } from "@/lib/images";
+import { getFurtherReadingForService } from "@/lib/content-links";
 import { buildServiceStructuredData, createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
@@ -31,6 +33,8 @@ const BOOKKEEPING_HELP_ITEMS = [
 ] as const;
 
 const BookkeepingAccountsPage = () => {
+  const furtherReading = getFurtherReadingForService("/bookkeeping-accounts");
+
   return (
     <>
       <JsonLd
@@ -153,6 +157,8 @@ const BookkeepingAccountsPage = () => {
           </div>
         </div>
       </section>
+
+      <FurtherReading articles={furtherReading} />
 
       <CTASection
         title="Ready to get your accounts in order?"

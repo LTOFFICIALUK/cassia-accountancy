@@ -3,10 +3,12 @@ import { Button } from "@/components/Button";
 import { ContentImage } from "@/components/ContentImage";
 import { CheckList } from "@/components/CheckList";
 import { CTASection } from "@/components/CTASection";
+import { FurtherReading } from "@/components/FurtherReading";
 import { Hero } from "@/components/Hero";
 import { JsonLd } from "@/components/JsonLd";
 import { SectionHeading } from "@/components/SectionHeading";
 import { IMAGES } from "@/lib/images";
+import { getFurtherReadingForService } from "@/lib/content-links";
 import { buildServiceStructuredData, createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
@@ -31,6 +33,8 @@ const MTD_HELP_ITEMS = [
 ] as const;
 
 const MakingTaxDigitalPage = () => {
+  const furtherReading = getFurtherReadingForService("/making-tax-digital");
+
   return (
     <>
       <JsonLd
@@ -159,6 +163,8 @@ const MakingTaxDigitalPage = () => {
           </div>
         </div>
       </section>
+
+      <FurtherReading articles={furtherReading} />
 
       <CTASection
         title="Ready for Making Tax Digital?"

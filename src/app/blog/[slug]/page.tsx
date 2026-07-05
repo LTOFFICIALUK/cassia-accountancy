@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { CTASection } from "@/components/CTASection";
 import { JsonLd } from "@/components/JsonLd";
 import { BLOG_CONTENT } from "@/lib/blog-content";
+import { ARTICLE_SERVICE_LINKS } from "@/lib/content-links";
 import { BLOG_POSTS } from "@/lib/constants";
 import { getBlogPostImage, getBlogPostOgImage } from "@/lib/images";
 import {
@@ -53,6 +54,7 @@ const BlogPostPage = async ({ params }: BlogPostPageProps) => {
 
   const publishedTime = parseDisplayDateToIso(post.date);
   const path = `/blog/${slug}`;
+  const serviceLink = ARTICLE_SERVICE_LINKS[slug];
 
   return (
     <>
@@ -100,6 +102,18 @@ const BlogPostPage = async ({ params }: BlogPostPageProps) => {
                 {paragraph}
               </p>
             ))}
+            {serviceLink && (
+              <p className="text-base leading-relaxed text-charcoal-light">
+                {serviceLink.prefix}
+                <Link
+                  href={serviceLink.href}
+                  className="font-medium text-sage underline decoration-gold/40 underline-offset-2 transition-colors hover:text-gold"
+                >
+                  {serviceLink.linkLabel}
+                </Link>
+                {serviceLink.suffix}
+              </p>
+            )}
           </div>
         </div>
       </article>
