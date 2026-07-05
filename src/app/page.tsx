@@ -24,6 +24,9 @@ export const metadata: Metadata = {
   title: {
     absolute: `${SITE_NAME} | Small Business Accountant UK`,
   },
+  verification: {
+    google: "l73rK_PoU7Ka_1w4aszWxI1qYCdPHfDwkzPios6eqcE",
+  },
 };
 
 const HomePage = () => {
