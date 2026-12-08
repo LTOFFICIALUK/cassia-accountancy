@@ -85,6 +85,22 @@ export const Footer = () => {
         </div>
 
         <div className="mt-10 border-t border-sage/10 pt-6 text-center text-xs text-charcoal-light">
+          <a
+            href="https://go-wirral.com/pages/directory/cassia-accountancy"
+            target="_blank"
+            rel="noopener"
+            title="Find Cassia Accountancy on Go Wirral"
+            className="mb-5 inline-block"
+          >
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="https://cdn.shopify.com/s/files/1/1014/7043/7720/files/go-wirral-badge-dark.png"
+              alt="Find Cassia Accountancy on Go Wirral"
+              width={176}
+              height={60}
+              style={{ border: 0, width: 176, maxWidth: "100%", height: "auto" }}
+            />
+          </a>
           <p>
             &copy; {currentYear} {SITE_NAME}. All rights reserved.
           </p>
